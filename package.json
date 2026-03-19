@@ -1,0 +1,34 @@
+{
+  "name": "qa-playground",
+  "version": "1.0.0",
+  "description": "Lift Off Feature - Playwright Automation Test Suite",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:backend": "playwright test tests/backend-api.spec.js",
+    "test:ui": "playwright test tests/frontend-ui.spec.js",
+    "test:inventory": "playwright test tests/inventory-service.spec.js",
+    "test:e2e": "playwright test tests/integration-e2e.spec.js",
+    "test:debug": "playwright test --debug",
+    "test:ui-mode": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://marketplace.staging.kargo.com"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "lift-off",
+    "app-bundle-targeting"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  }
+}
